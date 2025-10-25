@@ -1,0 +1,2 @@
+# Diabetes-Health-Care-Data-Analytics-with-Python
+This project analyzes a real-world Diabetes dataset to explore the relationship between health indicators such as Glucose, BMI, Age, and Blood Pressure and their impact on diabetes outcomes. Using Python and libraries like Pandas, NumPy, Matplotlib, Seaborn, and Plotly, I performed exploratory data analysis (EDA) to uncover key trends, correlations
